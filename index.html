@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:-apple-system,BlinkMacSystemFont,sans-serif;
+    overflow:hidden;
+}
+
+.container{
+    text-align:center;
+    max-width:650px;
+    padding:40px;
+    z-index:2;
+}
+
+h1{
+    font-size:22px;
+    font-weight:500;
+    margin-bottom:35px;
+    opacity:.9;
+}
+
+button{
+    background:white;
+    color:black;
+    border:none;
+    padding:14px 26px;
+    border-radius:40px;
+    font-size:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.04);
+}
+
+.message{
+    display:none;
+    animation:fade 1s ease;
+}
+
+p{
+    font-size:18px;
+    line-height:1.8;
+    color:#d4d4d4;
+    font-weight:300;
+}
+
+.line{
+    width:80px;
+    height:1px;
+    background:rgba(255,255,255,.15);
+    margin:35px auto;
+}
+
+.glow{
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:radial-gradient(circle, rgba(255,70,120,.15), transparent 70%);
+    filter:blur(40px);
+}
+
+.small{
+    margin-top:40px;
+    font-size:14px;
+    opacity:.5;
+    letter-spacing:2px;
+}
+
+@keyframes fade{
+
+    from{
+        opacity:0;
+        transform:translateY(10px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="glow"></div>
+
+<div class="container">
+
+    <h1>para sabrina</h1>
+
+    <button onclick="mostrarMensagem()">
+        clique para ver a mensagem
+    </button>
+
+    <div class="message" id="mensagem">
+
+        <div class="line"></div>
+
+        <p>
+            bezinho,
+            eu amo amar você.
+        </p>
+
+        <div class="small">
+            ❤️
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function mostrarMensagem(){
+
+    document
+        .getElementById("mensagem")
+        .style.display = "block";
+
+}
+
+</script>
+
+</body>
+</html>
